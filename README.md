@@ -20,13 +20,13 @@
 | 想定外エラーの通知 | エラー番号・内容・発生元・対象シート・対象セルを表示して停止 | `On Error GoTo` + `Select Case` |
 
 ## 出力例
-### 各店舗のデータ一覧
+### 各店舗のデータ（集計対象）
 
 | 店舗A | 店舗B | 店舗C |
 |---|---|---|
 |![店舗A](image/店舗A.png) | ![店舗B](image/店舗B.png) | ![店舗C](image/店舗C.png) |
 
-### 実行結果
+### 実行結果（各店舗のデータから集計）
 
 ![実行結果](image/result.gif)
 
@@ -79,21 +79,21 @@
 ### ディレクトリ構成
 ```
 vba-store-summary-automation
-├── build
+├── build/
 │   └── store_sales_dummy.xlsm  # Excelデータ（Claudeにて作成したダミーデータ）
 │
-├── image
+├── image/
 │   ├── 店舗A.png               # 店舗Aの売上データ画像
 │   ├── 店舗B.png               # 店舗Bの売上データ画像
 │   ├── 店舗C.png               # 店舗Cの売上データ画像
 │   └── result.gif              # 実行結果GIF
 │
-└── src
-    ├── classes                 # クラスモジュール
+└── src/
+    ├── classes/                 # クラスモジュール
     │   ├── CCompany.cls        # 店舗別のデータを総集計するクラス
     │   ├── CSale.cls           # 売上データをまとめるクラス
     │   └── CStore.cls          # 売上データを店舗別に集計するクラス
     │
-    └── modules
+    └── modules/
         └── StoreSummary.bas    # メインプログラム（標準モジュール）
 ```
